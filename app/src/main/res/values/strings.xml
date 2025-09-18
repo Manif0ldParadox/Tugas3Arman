@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">tugaspendaftaranarman</string>
+
+
+
+        <string name="form_title">Form Pendaftaran</string>
+
+        <string name="nim_label">NIM</string>
+
+        <string name="name_label">Nama Lengkap</string>
+
+        <string name="email_label">Email</string>
+
+        <string name="address_label">Alamat</string>
+
+        <string name="register_button">DAFTAR</string>
+
+
+</resources>
